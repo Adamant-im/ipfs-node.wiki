@@ -1,15 +1,15 @@
-# Upload file
+## Upload file
 Request body type: `form-data`
 
 It should contain a "files" field, which can accept an array of files up to 5 pieces at a time.
 
-## Request
+### Request
 ```POST /api/file/upload```
 ```bash
 curl -i --location 'http://localhost:4000/api/file/upload' --form 'files=@"file.txt"'
 ```
 
-## Response
+### Response
 ```text
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
@@ -18,15 +18,15 @@ Content-Type: application/json; charset=utf-8
 {"filesNames":["file.txt"],"cids":["bafkreif7v2d2wdyh6pz5y2pwmrpegfpdgh5u7n5vomxnbofraqhuk2wapm"]}
 ```
 
-# Get file
+## Get file
 
-## Request
+### Request
 ```GET /api/file/:cid```
 ```bash
 curl -i --location 'http://localhost:4000/api/file/bafkreif7v2d2wdyh6pz5y2pwmrpegfpdgh5u7n5vomxnbofraqhuk2wapm'
 ```
 
-## Response
+### Response
 ```text
 HTTP/1.1 200 OK
 Content-Type: application/octet-stream
@@ -35,15 +35,15 @@ Content-Type: application/octet-stream
 Hello ipfs-node!
 ```
 
-# Get node info
+## Get node info
 
-## Request
+### Request
 ```GET /api/node/info```
 ```bash
 curl -i --location 'http://localhost:4000/api/node/info'
 ```
 
-## Response
+### Response
 ```text
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
