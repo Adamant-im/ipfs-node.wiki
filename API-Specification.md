@@ -2,8 +2,6 @@
 
 The complete API specification for the ADAMANT IPFS Node is available through our interactive Swagger documentation.
 
-## Accessing the API Documentation
-
 ### Swagger UI
 Visit the Swagger interface at your local node running: [http://localhost:4000/swagger](http://localhost:4000/swagger)
 
