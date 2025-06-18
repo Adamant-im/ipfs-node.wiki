@@ -4,5 +4,6 @@ ADAMANT IPFS node is a specialized IPFS (InterPlanetary File System) node design
 
 * [[Installation]]
 * [[Configuration]]
+* [[Usage examples]]
 * [[API Specification]]
 * [[Todo]]
