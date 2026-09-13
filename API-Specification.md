@@ -1,8 +1,12 @@
-[Swagger interface url is needed to be updated]::
+# This page has moved
 
-The complete API specification for the ADAMANT IPFS Node is available through our interactive Swagger documentation.
+The API specification is at **https://ipfs-node.docs.adamant.im/reference/endpoints**, and the
+machine-readable OpenAPI 3.1 document is served at
+**https://ipfs-node.docs.adamant.im/openapi.yaml**.
 
-### Swagger UI
-Visit the Swagger interface at your local node running: [http://localhost:4000/swagger](http://localhost:4000/swagger)
+The Swagger interface this page used to advertise does not exist. The service has never served
+`/swagger`, and neither the node nor the documentation site runs an interactive API explorer.
 
-This provides an interactive API documentation where you can browse all available endpoints and test API calls.
+- [API overview and examples](https://ipfs-node.docs.adamant.im/reference/api)
+- [Generated endpoint reference](https://ipfs-node.docs.adamant.im/reference/endpoints)
+- [OpenAPI document](https://ipfs-node.docs.adamant.im/openapi.yaml)

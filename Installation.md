@@ -1,20 +1,11 @@
-- You will need Node.js v22.16.0 (You can install via nvm: https://github.com/nvm-sh/nvm):
-```bash
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
-nvm install v22.16.0
-nvm use v22.16.0
-```
+# This page has moved
 
-- Cloning and building node:
-```bash
-git clone https://github.com/Adamant-im/ipfs-node.git
-cd ipfs-node 
-npm i
-npm run build
-```
+Installation is documented at **https://ipfs-node.docs.adamant.im/guide/installation**.
 
-- Running node with [pm2](https://github.com/Unitech/pm2) process manager:
-```bash
-npm i -g pm2
-pm2 start dist/index.js --name="IPFS node"
-```
+The instructions that used to be here are obsolete: the service now requires Node.js 24, not
+Node.js 22, and `npm ci` must run install scripts because Helia pulls a native module whose
+prebuilt binary is downloaded during installation.
+
+- [Quick start](https://ipfs-node.docs.adamant.im/guide/quick-start)
+- [Installation guide](https://ipfs-node.docs.adamant.im/guide/installation)
+- [Run it with Docker](https://ipfs-node.docs.adamant.im/guide/docker)
